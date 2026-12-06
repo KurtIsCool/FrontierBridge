@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frontierbridge-local"
+version = "0.5.2"
+description = "Local evidence-driven coding agent experiment toolkit"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = []
+
+[project.scripts]
+frontierbridge = "frontierbridge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["frontierbridge*"]
+
+[project.optional-dependencies]
+evidence = ["cryptography>=42"]
+data = ["pyarrow>=15"]

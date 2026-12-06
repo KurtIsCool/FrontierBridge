@@ -1,0 +1,55 @@
+name: Windows and Linux compatibility
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compatibility:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            lock: requirements-linux-x86_64-py312.lock
+          - runner: windows-2022
+            lock: requirements-windows-x86_64-py312.lock
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 20
+    env:
+      LOCK_FILE: ${{ matrix.lock }}
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12.13'
+      - name: Install reviewed versions and verify dependencies
+        run: |
+          python -m pip install --only-binary=:all: --require-hashes -r "$LOCK_FILE"
+          python -m pip check
+          python -m scripts.dependency_evidence inventory "$LOCK_FILE"
+      - name: Run unit and repository fixture tests
+        run: python -m unittest discover -s tests -v
+      - name: Verify Linux private storage across local accounts
+        if: runner.os == 'Linux'
+        run: bash scripts/linux-private-preflight.sh
+      - name: Build source distribution and wheel
+        run: |
+          python -c "from setuptools.build_meta import build_sdist; build_sdist('dist')"
+          python -m pip wheel --no-deps --no-build-isolation dist/*.tar.gz --wheel-dir dist
+      - name: Verify installed package outside source checkout
+        run: |
+          python -m pip install --no-deps dist/*.whl
+          cd "$RUNNER_TEMP"
+          python -I -m frontierbridge.checkpoint preflight
+      - name: Screen locked packages for published advisories
+        run: python -m scripts.dependency_evidence advisories "$LOCK_FILE"

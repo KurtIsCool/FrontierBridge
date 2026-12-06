@@ -1,0 +1,15 @@
+include CHANGELOG.md MASTER_BLUEPRINT.md README.md SETUP_REPORT.md TEST_REPORT.txt FINAL_IMPLEMENTATION_REPORT.md
+include ENVIRONMENT_MANIFEST.json BENCHMARK_PROVENANCE.json
+include INFRASTRUCTURE_RECOVERY_REPORT.md WINDOWS_ERROR_ROOT_CAUSE_MATRIX.md LINUX_WORKER_SETUP.md
+include DEPENDENCY_AUDIT.md EVALUATOR_CONTROL_REPORT.md FIRST_MODEL_EXPERIMENT.md
+include REMAINING_BLOCKERS.md SBOM.cdx.json
+include EXPERIMENTAL_RECOVERY_REPORT.md ORIGINAL_BENCHMARK_SPECIFICATION.md MANUAL_EXPERIMENT_GUIDE.md
+include requirements-*.lock requirements-*.in
+include .env.example .gitattributes .gitignore .python-version
+include examples/repository_fixture/.dockerignore
+recursive-include .github/workflows *.yml
+recursive-include docs *.md *.json *.txt
+recursive-include examples *.py *.json *.md *.diff Dockerfile verify
+recursive-include scripts *.py *.sh
+recursive-include tests *.py
+global-exclude *.py[cod] *.parquet *.jsonl *.pem *.key *.sqlite* *.db* private_dataset.json

@@ -1,0 +1,7 @@
+{
+  "target/frontierbridge/__init__.py": "dae6b35c5d2fe059a2bbfc1a9826d9684671583eb6ff9053fc324dda957cd4ad",
+  "target/frontierbridge/ledger.py": "f9f975e27e24f30549a88b59266bc5c1a99b4cb563e3dd558d5d220e995eb6d5",
+  "verifier/test_ledger.py": "4850f552783f51259326b329e94342e60d0e067476c8f323cd4fcd99659bef9b",
+  "known_fix.diff": "c8afe0bd102ca3bee9953566840a6a7c7b877c3f418dffdc13dca8bacde9991a",
+  "incomplete_fix.diff": "b4278e0d510b443c5ecae7a34fb798f28f42d6c640831b93f55fc1a7e15f60c2"
+}

@@ -1,0 +1,13 @@
+basedpyright==1.40.2
+cffi==2.1.1
+colorama==0.4.6
+cryptography==51.0.1
+iniconfig==2.3.1
+nodejs-wheel-binaries==24.19.0
+packaging==26.3
+pluggy==1.6.0
+pycparser==3.12
+pygments==2.21.0
+pytest==9.1.1
+ruff==0.16.10
+setuptools==84.2.1

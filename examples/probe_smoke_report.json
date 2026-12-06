@@ -1,0 +1,397 @@
+{
+  "run_id": "smoke-v02",
+  "evidence_kind": "authored_probe_smoke_test",
+  "certified": false,
+  "paid_calls": 0,
+  "task_count": 6,
+  "pass_counts": {
+    "known_bug": 0,
+    "known_fix": 6
+  },
+  "failure_profile": {
+    "behavior_mismatch": 6,
+    "edge_case_failure": 5
+  },
+  "rows": [
+    {
+      "task_id": "clamp",
+      "arm": "known_bug",
+      "evaluator_digest": "826116af8d45b9c708bb23b67999e6cec4c156e4fea27d2db7903a63140d882f",
+      "submission_digest": "2c9fd121fa70bc86be17fbf9043ac0e28072ca5821bb1fae6fe9a8509d4492fa",
+      "elapsed_seconds": 0.00018830999988495023,
+      "status": "fail",
+      "diagnosis": [
+        "behavior_mismatch"
+      ],
+      "checks": [
+        {
+          "case": "lower",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "inside",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "upper",
+          "passed": false,
+          "error": null
+        },
+        {
+          "case": "boundary",
+          "passed": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "clamp",
+      "arm": "known_fix",
+      "evaluator_digest": "826116af8d45b9c708bb23b67999e6cec4c156e4fea27d2db7903a63140d882f",
+      "submission_digest": "d98e5094555d73f788c1a4e407859928d6c088cd01d612c27e8b04cc89cca577",
+      "elapsed_seconds": 6.76109998494212e-05,
+      "status": "pass",
+      "diagnosis": [],
+      "checks": [
+        {
+          "case": "lower",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "inside",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "upper",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "boundary",
+          "passed": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "ceil-div",
+      "arm": "known_bug",
+      "evaluator_digest": "6fd0288534e2ae53d2cb5dcaa9dd500950fca78880803b20b02f80e0c66ab100",
+      "submission_digest": "8f9ab1c85ef8816ad7e129b3b860fa4d39c1525637adff3d227b419b6af5c7d6",
+      "elapsed_seconds": 3.838699967673165e-05,
+      "status": "fail",
+      "diagnosis": [
+        "behavior_mismatch",
+        "edge_case_failure"
+      ],
+      "checks": [
+        {
+          "case": "exact",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "remainder",
+          "passed": false,
+          "error": null
+        },
+        {
+          "case": "zero",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "small",
+          "passed": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "ceil-div",
+      "arm": "known_fix",
+      "evaluator_digest": "6fd0288534e2ae53d2cb5dcaa9dd500950fca78880803b20b02f80e0c66ab100",
+      "submission_digest": "f4d03a6f8c070809ed3b65d2e278c9c1bba057ef9a4006cc8275cf3e2eebae03",
+      "elapsed_seconds": 4.712999998446321e-05,
+      "status": "pass",
+      "diagnosis": [],
+      "checks": [
+        {
+          "case": "exact",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "remainder",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "zero",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "small",
+          "passed": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "overlap",
+      "arm": "known_bug",
+      "evaluator_digest": "4b0ecd57efd92fe16e1a552c260261762ca08a3f09adcd7aba8fc4e6aed09f32",
+      "submission_digest": "e644592e9c3c59a4fe5d58df7ac7394b93b5c228e27547b48cf63ddce40ed5fa",
+      "elapsed_seconds": 5.2909000260115135e-05,
+      "status": "fail",
+      "diagnosis": [
+        "behavior_mismatch",
+        "edge_case_failure"
+      ],
+      "checks": [
+        {
+          "case": "disjoint",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "touch",
+          "passed": false,
+          "error": null
+        },
+        {
+          "case": "inside",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "cross",
+          "passed": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "overlap",
+      "arm": "known_fix",
+      "evaluator_digest": "4b0ecd57efd92fe16e1a552c260261762ca08a3f09adcd7aba8fc4e6aed09f32",
+      "submission_digest": "0797a08a8904016f8fa6049b80ea5890290d032486da37095242a72ab86dd2f9",
+      "elapsed_seconds": 3.830700006801635e-05,
+      "status": "pass",
+      "diagnosis": [],
+      "checks": [
+        {
+          "case": "disjoint",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "touch",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "inside",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "cross",
+          "passed": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "discount",
+      "arm": "known_bug",
+      "evaluator_digest": "623e0d04511aaeb4a74f3985b921a181b14035ea10bb8b81b175a998383d6839",
+      "submission_digest": "fbfb6b0fed1094c007f8099a6048c2ff41d1a444b12da4284854ba0667d6e4c0",
+      "elapsed_seconds": 2.7630999738903483e-05,
+      "status": "fail",
+      "diagnosis": [
+        "behavior_mismatch",
+        "edge_case_failure"
+      ],
+      "checks": [
+        {
+          "case": "regular",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "exceeds",
+          "passed": false,
+          "error": null
+        },
+        {
+          "case": "equal",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "zero",
+          "passed": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "discount",
+      "arm": "known_fix",
+      "evaluator_digest": "623e0d04511aaeb4a74f3985b921a181b14035ea10bb8b81b175a998383d6839",
+      "submission_digest": "b340b56600a771e8e79680f7eaad82c02e78d4ddfc64cd4d8d7926f6594e5d90",
+      "elapsed_seconds": 3.771599995161523e-05,
+      "status": "pass",
+      "diagnosis": [],
+      "checks": [
+        {
+          "case": "regular",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "exceeds",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "equal",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "zero",
+          "passed": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "sign",
+      "arm": "known_bug",
+      "evaluator_digest": "cb8483fa3b1f6a58a782c73bdb3de25159b85afeebe4a528188d5befdb444528",
+      "submission_digest": "4a365431b76febe30d7dadeee60567c3dc6d5cab017ebe7c9c3b034680aa9c67",
+      "elapsed_seconds": 3.604400035328581e-05,
+      "status": "fail",
+      "diagnosis": [
+        "behavior_mismatch",
+        "edge_case_failure"
+      ],
+      "checks": [
+        {
+          "case": "negative",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "zero",
+          "passed": false,
+          "error": null
+        },
+        {
+          "case": "positive",
+          "passed": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "sign",
+      "arm": "known_fix",
+      "evaluator_digest": "cb8483fa3b1f6a58a782c73bdb3de25159b85afeebe4a528188d5befdb444528",
+      "submission_digest": "90d7d7282e4fc1981bd74c41ec76a871168fa7c3af0d2daf5fc16c719ff4cf1e",
+      "elapsed_seconds": 3.802699984589708e-05,
+      "status": "pass",
+      "diagnosis": [],
+      "checks": [
+        {
+          "case": "negative",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "zero",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "positive",
+          "passed": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "wrap",
+      "arm": "known_bug",
+      "evaluator_digest": "1a5d899705b5faf0d09d50700bb7de6e3ff2c954dd018d9dceb32eaa7a5e197c",
+      "submission_digest": "807f27f377b567951b64f719544dae98d5dcf4278084adc88eac4eeda125786f",
+      "elapsed_seconds": 3.287900017312495e-05,
+      "status": "fail",
+      "diagnosis": [
+        "behavior_mismatch",
+        "edge_case_failure"
+      ],
+      "checks": [
+        {
+          "case": "normal",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "negative",
+          "passed": false,
+          "error": null
+        },
+        {
+          "case": "multiple",
+          "passed": false,
+          "error": null
+        },
+        {
+          "case": "large",
+          "passed": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "wrap",
+      "arm": "known_fix",
+      "evaluator_digest": "1a5d899705b5faf0d09d50700bb7de6e3ff2c954dd018d9dceb32eaa7a5e197c",
+      "submission_digest": "2df2bc37358ab81b84a680009e3d2f34b4f14ac82e4020c458fb320f43477750",
+      "elapsed_seconds": 5.230799979472067e-05,
+      "status": "pass",
+      "diagnosis": [],
+      "checks": [
+        {
+          "case": "normal",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "negative",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "multiple",
+          "passed": true,
+          "error": null
+        },
+        {
+          "case": "large",
+          "passed": true,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "warning": "Known bugs and known fixes, not AI outputs. No model capability claim."
+}

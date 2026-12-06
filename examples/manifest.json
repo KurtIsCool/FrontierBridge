@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "synthetic_fixture",
+  "tasks": [
+    {
+      "task_id": "t0",
+      "repository_family": "r0",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t1",
+      "repository_family": "r0",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t2",
+      "repository_family": "r0",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t3",
+      "repository_family": "r0",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t4",
+      "repository_family": "r0",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t5",
+      "repository_family": "r1",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t6",
+      "repository_family": "r1",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t7",
+      "repository_family": "r1",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t8",
+      "repository_family": "r1",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t9",
+      "repository_family": "r1",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t10",
+      "repository_family": "r2",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t11",
+      "repository_family": "r2",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t12",
+      "repository_family": "r2",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t13",
+      "repository_family": "r2",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t14",
+      "repository_family": "r2",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t15",
+      "repository_family": "r3",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t16",
+      "repository_family": "r3",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t17",
+      "repository_family": "r3",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t18",
+      "repository_family": "r3",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    },
+    {
+      "task_id": "t19",
+      "repository_family": "r3",
+      "split": "validation",
+      "revision": "fixture-v1",
+      "evaluator_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dataset_license": "original test fixture",
+      "source": "local synthetic fixture"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Python 3.12 setup tools and signing. External benchmark dependencies are separate.
+basedpyright==1.40.2
+cryptography==51.0.1
+pytest==9.1.1
+ruff==0.16.10
+setuptools==84.2.1

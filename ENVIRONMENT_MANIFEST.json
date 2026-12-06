@@ -1,0 +1,89 @@
+{
+  "project": "FrontierBridge v0.5.0",
+  "phase": "A",
+  "validation_date": "2026-12-06",
+  "phase_b_ready": false,
+  "pristine_git_checkpoint": "6d8c280a7faf0730ebe303c9fd98d9faebc4141a",
+  "host": {
+    "os": "Windows 10 Home 22H2",
+    "build": "19045.6466",
+    "architecture": "AMD64",
+    "processor": "Intel Core i7-7500U",
+    "logical_processors": 4,
+    "usable_memory_bytes": 12763664384,
+    "available_memory_bytes_at_inventory": 2138836992,
+    "drive_capacity_bytes": 255363067904,
+    "drive_free_bytes_at_preflight": 24925257728,
+    "gpu": "NVIDIA GeForce 930MX",
+    "gpu_memory_mib": 2048,
+    "wsl_version": "3.0.5.0",
+    "wsl_kernel_package": "6.18.58.1-1",
+    "wsl_enumeration": "E_ACCESSDENIED",
+    "runnable_virtualization_verified": false,
+    "docker_cli_located": false,
+    "docker_daemon_verified": false
+  },
+  "toolchain": {
+    "python_versions_executed": ["3.11.16", "3.12.13", "3.14.5"],
+    "selected_python": "3.12.13",
+    "virtual_env": ".venv312",
+    "sqlite": "3.50.4",
+    "git": "2.51.0.windows.2",
+    "uv": "0.12.5",
+    "lock": {
+      "file": "requirements-phase-a-win-amd64-py312.lock",
+      "scope": "Windows AMD64, CPython 3.12",
+      "sha256": "04bdd338215829587904fbb13ace26bf521c783f393442908b73118d2a84556f",
+      "packages_installed": 13,
+      "hash_enforced_sync": "passed",
+      "regenerated_pins_and_hashes": "identical"
+    },
+    "direct_installs": {
+      "basedpyright": "1.40.2",
+      "cryptography": "51.0.1",
+      "pytest": "9.1.1",
+      "ruff": "0.16.10",
+      "setuptools": "84.2.1"
+    },
+    "external_candidates": {
+      "pyarrow": "23.0.1",
+      "swebench": "4.1.0",
+      "mini-swe-agent": "2.0.0",
+      "resolved_and_installed": false,
+      "harbor": "optional, documentation reviewed"
+    }
+  },
+  "checks": {
+    "git_integrity": "passed",
+    "ignore_patterns": "passed",
+    "sqlite_persistence": "passed",
+    "ed25519_and_tamper_rejection": "passed",
+    "artifact_hash_round_trip": "passed",
+    "scripted_development_demo": "passed twice",
+    "authored_expression_smoke": { "known_fixed_passes": 6, "known_buggy_passes": 0 },
+    "full_suite": { "started": 129, "passed": 65, "cases_with_errors": 60, "error_events": 115, "skipped": 4, "assertion_failures": 0 },
+    "private_temp_directory": "access denied",
+    "editable_install": "blocked by private temp directory access",
+    "trusted_repository_regression": "verifier blocked by private temp directory access",
+    "container_network_resource_isolation_and_cleanup": "blocked by unavailable Docker daemon",
+    "dependency_consistency": "passed",
+    "dependency_vulnerability_audit": "blocked by host egress",
+    "model_provider_credentials": { "openai": false, "anthropic": false },
+    "paid_model_calls": 0
+  },
+  "dataset": {
+    "id": "princeton-nlp/SWE-bench_Lite",
+    "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+    "split": "dev",
+    "path": "data/dev-00000-of-00001.parquet",
+    "expected_rows": 23,
+    "expected_bytes": 119551,
+    "expected_sha256": "8312f321838051849d2fa7c6ca071244733a3e90bb517ff6ca8186f722199b5c",
+    "upstream_pointer_verified": true,
+    "host_connection": "refused before HTTP response",
+    "downloaded": false,
+    "download_integrity_verified": false,
+    "redistribution_rights_cleared": false,
+    "external_subset_created": false
+  }
+}

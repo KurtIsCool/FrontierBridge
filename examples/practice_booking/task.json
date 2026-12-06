@@ -1,0 +1,15 @@
+{
+  "task_id": "PRACTICE-BOOKING",
+  "repository": "classroom-calendar",
+  "category": "boundary-condition",
+  "files": {
+    "booking.py": "e133db2f86cc9b9e0419e09d0b3809aba0713edd6c2bab589c8d42c4f376b41b"
+  },
+  "editable_paths": [
+    "booking.py"
+  ],
+  "python": "3.12.13",
+  "entrypoint": "booking.py",
+  "issue_sha256": "018f5ae37d8269c4b960148ec6f6d350e4ac6edec490d18c7cb19ebb271bbc19",
+  "snapshot_sha256": "d8467371c2c297e6e3b30edb1f45b60638f4e9c89d56d4bd76aca7a9edfff3a1"
+}

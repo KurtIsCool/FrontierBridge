@@ -1,0 +1,1003 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "FrontierBridge",
+      "version": "0.5.2"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/basedpyright@1.40.2",
+      "name": "basedpyright",
+      "version": "1.40.2",
+      "purl": "pkg:pypi/basedpyright@1.40.2",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "basedpyright-1.40.2.dist-info/licenses/LICENSE.txt"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "basedpyright/dist/typeshed-fallback/LICENSE"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cffi@2.1.1",
+      "name": "cffi",
+      "version": "2.1.1",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "cffi-2.1.1.dist-info/licenses/LICENSE"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT-0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/colorama@0.4.6",
+      "name": "colorama",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "colorama-0.4.6.dist-info/licenses/LICENSE.txt"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cryptography@51.0.1",
+      "name": "cryptography",
+      "version": "51.0.1",
+      "purl": "pkg:pypi/cryptography@51.0.1",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "cryptography-51.0.1.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "cryptography-51.0.1.dist-info/licenses/LICENSE.BSD"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/iniconfig@2.3.1",
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "purl": "pkg:pypi/iniconfig@2.3.1",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "iniconfig-2.3.1.dist-info/licenses/LICENSE"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/nodejs-wheel-binaries@24.19.0",
+      "name": "nodejs-wheel-binaries",
+      "version": "24.19.0",
+      "purl": "pkg:pypi/nodejs-wheel-binaries@24.19.0",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/corepack/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@gar/promise-retry/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@isaacs/fs-minipass/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@isaacs/string-locale-compare/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/arborist/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/arborist/bin/license.js"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/config/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/fs/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/fs/lib/cp/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/git/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/installed-package-contents/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/map-workspaces/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/metavuln-calculator/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/name-from-folder/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/node-gyp/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/package-json/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/package-json/lib/license.js"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/promise-spawn/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/query/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/redact/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@npmcli/run-script/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@sigstore/bundle/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@sigstore/core/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@sigstore/protobuf-specs/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@sigstore/sign/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@sigstore/tuf/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@tufjs/canonical-json/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/@tufjs/models/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/abbrev/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/agent-base/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/aproba/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/archy/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/balanced-match/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/bin-links/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/binary-extensions/license"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/brace-expansion/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/cacache/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/chalk/license"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/chownr/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/ci-info/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/cidr-regex/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/cmd-shim/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/common-ancestor-path/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/cssesc/LICENSE-MIT.txt"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/debug/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/diff/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/env-paths/license"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/exponential-backoff/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/fastest-levenshtein/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/fs-minipass/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/glob/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/graceful-fs/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/hosted-git-info/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/http-cache-semantics/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/http-proxy-agent/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/https-proxy-agent/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/iconv-lite/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/ignore-walk/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/ini/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/init-package-json/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/ip-address/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/is-cidr/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/isexe/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/json-parse-even-better-errors/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/json-stringify-nice/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/jsonparse/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/just-diff-apply/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/just-diff/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/libnpmaccess/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/libnpmdiff/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/libnpmexec/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/libnpmfund/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/libnpmorg/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/libnpmpack/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/libnpmpublish/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/libnpmsearch/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/libnpmteam/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/libnpmversion/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/lru-cache/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/make-fetch-happen/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/minimatch/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/minipass-collect/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/minipass-fetch/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/minipass-flush/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/minipass-pipeline/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/minipass-pipeline/node_modules/minipass/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/minipass-pipeline/node_modules/yallist/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/minipass-sized/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/minipass/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/minizlib/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/ms/license.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/mute-stream/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/negotiator/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/node-gyp/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/node-gyp/gyp/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/node-gyp/gyp/pylib/packaging/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/node-gyp/gyp/pylib/packaging/LICENSE.APACHE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/node-gyp/gyp/pylib/packaging/LICENSE.BSD"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/nopt/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/npm-audit-report/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/npm-bundled/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/npm-install-checks/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/npm-normalize-package-bin/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/npm-package-arg/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/npm-packlist/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/npm-pick-manifest/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/npm-profile/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/npm-registry-fetch/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/npm-user-validate/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/p-map/license"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/pacote/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/parse-conflict-json/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/path-scurry/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/postcss-selector-parser/LICENSE-MIT"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/proc-log/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/proggy/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/promise-all-reject-late/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/promise-call-limit/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/promzard/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/qrcode-terminal/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/read-cmd-shim/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/read/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/safer-buffer/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/semver/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/signal-exit/LICENSE.txt"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/sigstore/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/smart-buffer/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/socks-proxy-agent/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/socks/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/spdx-expression-parse/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/ssri/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/supports-color/license"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/tar/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/text-table/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/tiny-relative-date/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/tinyglobby/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/tinyglobby/node_modules/fdir/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/tinyglobby/node_modules/picomatch/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/treeverse/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/tuf-js/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/undici/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/undici/lib/web/fetch/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/util-deprecate/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/validate-npm-package-name/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/walk-up-path/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/which/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/write-file-atomic/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel/lib/node_modules/npm/node_modules/yallist/LICENSE.md"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "nodejs_wheel_binaries-24.19.0.dist-info/licenses/LICENSE"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/packaging@26.3",
+      "name": "packaging",
+      "version": "26.3",
+      "purl": "pkg:pypi/packaging@26.3",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "packaging-26.3.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "packaging-26.3.dist-info/licenses/LICENSE.APACHE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "packaging-26.3.dist-info/licenses/LICENSE.BSD"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-2-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pluggy@1.6.0",
+      "name": "pluggy",
+      "version": "1.6.0",
+      "purl": "pkg:pypi/pluggy@1.6.0",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "pluggy-1.6.0.dist-info/licenses/LICENSE"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pycparser@3.12",
+      "name": "pycparser",
+      "version": "3.12",
+      "purl": "pkg:pypi/pycparser@3.12",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "pycparser-3.12.dist-info/licenses/LICENSE"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pygments@2.21.0",
+      "name": "pygments",
+      "version": "2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "pygments-2.21.0.dist-info/licenses/LICENSE"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pytest@9.1.1",
+      "name": "pytest",
+      "version": "9.1.1",
+      "purl": "pkg:pypi/pytest@9.1.1",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "pytest-9.1.1.dist-info/licenses/LICENSE"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/ruff@0.16.10",
+      "name": "ruff",
+      "version": "0.16.10",
+      "purl": "pkg:pypi/ruff@0.16.10",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "ruff-0.16.10.dist-info/licenses/LICENSE"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/setuptools@84.2.1",
+      "name": "setuptools",
+      "version": "84.2.1",
+      "purl": "pkg:pypi/setuptools@84.2.1",
+      "properties": [
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools-84.2.1.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/config/NOTICE"
+        },
+        {
+          "name": "frontierbridge:packaged-license-path",
+          "value": "setuptools/config/_validate_pyproject/NOTICE"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/basedpyright@1.40.2",
+      "dependsOn": [
+        "pkg:pypi/nodejs-wheel-binaries@24.19.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/cffi@2.1.1",
+      "dependsOn": [
+        "pkg:pypi/pycparser@3.12"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/colorama@0.4.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cryptography@51.0.1",
+      "dependsOn": [
+        "pkg:pypi/cffi@2.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/iniconfig@2.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/nodejs-wheel-binaries@24.19.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/packaging@26.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pluggy@1.6.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pycparser@3.12",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pygments@2.21.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pytest@9.1.1",
+      "dependsOn": [
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/iniconfig@2.3.1",
+        "pkg:pypi/packaging@26.3",
+        "pkg:pypi/pluggy@1.6.0",
+        "pkg:pypi/pygments@2.21.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/ruff@0.16.10",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/setuptools@84.2.1",
+      "dependsOn": []
+    }
+  ]
+}

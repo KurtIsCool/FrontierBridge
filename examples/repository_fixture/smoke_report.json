@@ -1,0 +1,28 @@
+{
+  "kind": "trusted_authored_repository_regression",
+  "records": [
+    {
+      "arm": "original",
+      "passed": false,
+      "expected": false,
+      "exit_code": 1,
+      "log": "F..\n======================================================================\nFAIL: test_nonstring_id_cannot_settle_string_reservation (__main__.LedgerRegression.test_nonstring_id_cannot_settle_string_reservation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/mnt/data/FrontierBridge_v0.4/examples/repository_fixture/verifier/test_ledger.py\", line 12, in test_nonstring_id_cannot_settle_string_reservation\n    with self.assertRaises(ValueError):\n         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 3 tests in 0.013s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "arm": "incomplete",
+      "passed": false,
+      "expected": false,
+      "exit_code": 1,
+      "log": "F..\n======================================================================\nFAIL: test_nonstring_id_cannot_settle_string_reservation (__main__.LedgerRegression.test_nonstring_id_cannot_settle_string_reservation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/mnt/data/FrontierBridge_v0.4/examples/repository_fixture/verifier/test_ledger.py\", line 12, in test_nonstring_id_cannot_settle_string_reservation\n    with self.assertRaises(ValueError):\n         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 3 tests in 0.013s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "arm": "corrected",
+      "passed": true,
+      "expected": true,
+      "exit_code": 0,
+      "log": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.011s\n\nOK\n"
+    }
+  ],
+  "certified": false,
+  "warning": "Host-only trusted fixture. No model outputs or external repositories executed."
+}

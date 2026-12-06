@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "status": "blocked_not_acquired",
+  "dataset": {
+    "id": "princeton-nlp/SWE-bench_Lite",
+    "split": "dev",
+    "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+    "path": "data/dev-00000-of-00001.parquet",
+    "expected_bytes": 119551,
+    "expected_sha256": "8312f321838051849d2fa7c6ca071244733a3e90bb517ff6ca8186f722199b5c",
+    "expected_rows": 23,
+    "metadata_source": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite/commit/6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+    "binary_url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite/resolve/6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2/data/dev-00000-of-00001.parquet"
+  },
+  "acquisition": {
+    "attempt": "HTTPS header probe through the workspace network failed before an upstream response. No binary was received.",
+    "actual_bytes": 0,
+    "actual_sha256": null,
+    "schema_verified": false,
+    "selected_instances": []
+  },
+  "schema_expected": [
+    "instance_id",
+    "repo",
+    "base_commit",
+    "problem_statement",
+    "patch",
+    "test_patch",
+    "FAIL_TO_PASS",
+    "PASS_TO_PASS"
+  ],
+  "rights": {
+    "review_status": "pending_selected_task_and_distribution_review",
+    "redistribution": "raw dataset and evaluator material excluded"
+  },
+  "separation": {
+    "boundary": "evaluator retains raw records, oracle, tests, results and keys; agent receives reviewed issue and pre-fix source",
+    "verified_on_workers": false
+  },
+  "evaluator": {
+    "revision": null,
+    "image_ids": [],
+    "official_runs": 0,
+    "signed_evaluations": 0
+  },
+  "agent": {
+    "revision": null,
+    "model_calls": 0,
+    "billed_usd": 0
+  }
+}

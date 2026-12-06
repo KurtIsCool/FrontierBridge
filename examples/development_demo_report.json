@@ -1,0 +1,266 @@
+{
+  "evidence_kind": "scripted_fixture_only",
+  "paid_api_calls": 0,
+  "plan": {
+    "experiment_id": "demo",
+    "seed": 42,
+    "task_ids": [
+      "ceil-div",
+      "clamp",
+      "discount",
+      "overlap",
+      "sign",
+      "wrap"
+    ],
+    "policies": [
+      {
+        "policy_id": "baseline",
+        "interventions": []
+      },
+      {
+        "policy_id": "fixture-candidate",
+        "interventions": [
+          "acceptance_criteria"
+        ]
+      }
+    ],
+    "policy_digests": [
+      "0028fd0918defb13ec64746f33c2f56dbdfce05bbfd073bffa7f98a7975e14a5",
+      "a27b4f87e95fb61da8422622bfb67c9ffed1f16d95e9825f784630aa25a51be6"
+    ],
+    "schedule": [
+      {
+        "task_id": "overlap",
+        "arm": 1,
+        "run_id": "demo.overlap.1"
+      },
+      {
+        "task_id": "overlap",
+        "arm": 0,
+        "run_id": "demo.overlap.0"
+      },
+      {
+        "task_id": "clamp",
+        "arm": 1,
+        "run_id": "demo.clamp.1"
+      },
+      {
+        "task_id": "clamp",
+        "arm": 0,
+        "run_id": "demo.clamp.0"
+      },
+      {
+        "task_id": "discount",
+        "arm": 1,
+        "run_id": "demo.discount.1"
+      },
+      {
+        "task_id": "discount",
+        "arm": 0,
+        "run_id": "demo.discount.0"
+      },
+      {
+        "task_id": "sign",
+        "arm": 1,
+        "run_id": "demo.sign.1"
+      },
+      {
+        "task_id": "sign",
+        "arm": 0,
+        "run_id": "demo.sign.0"
+      },
+      {
+        "task_id": "ceil-div",
+        "arm": 1,
+        "run_id": "demo.ceil-div.1"
+      },
+      {
+        "task_id": "ceil-div",
+        "arm": 0,
+        "run_id": "demo.ceil-div.0"
+      },
+      {
+        "task_id": "wrap",
+        "arm": 0,
+        "run_id": "demo.wrap.0"
+      },
+      {
+        "task_id": "wrap",
+        "arm": 1,
+        "run_id": "demo.wrap.1"
+      }
+    ],
+    "split": "development",
+    "certified": false
+  },
+  "report": {
+    "plan_digest": "d9b36bd6e96c40f8590546fef89a0dbae79ce95a8d50eb8f2aebb6bc78ea3335",
+    "model_revision": "scripted-fixture",
+    "baseline": {
+      "tasks": 6,
+      "passes": 0,
+      "cost_microusd": 180,
+      "cost_per_pass_microusd": null
+    },
+    "candidate": {
+      "tasks": 6,
+      "passes": 6,
+      "cost_microusd": 180,
+      "cost_per_pass_microusd": 30.0
+    },
+    "uplift": 1.0,
+    "profiles": [
+      {
+        "model_revision": "scripted-fixture",
+        "policy_digest": "0028fd0918defb13ec64746f33c2f56dbdfce05bbfd073bffa7f98a7975e14a5",
+        "attempts": 6,
+        "distinct_tasks": 6,
+        "passes": 0,
+        "failure_counts": {
+          "behavior_mismatch": 6,
+          "edge_case_failure": 5
+        },
+        "distinct_task_support": {
+          "behavior_mismatch": 6,
+          "edge_case_failure": 5
+        },
+        "evidence": {
+          "behavior_mismatch": [
+            "demo.ceil-div.0",
+            "demo.clamp.0",
+            "demo.discount.0",
+            "demo.overlap.0",
+            "demo.sign.0",
+            "demo.wrap.0"
+          ],
+          "edge_case_failure": [
+            "demo.ceil-div.0",
+            "demo.discount.0",
+            "demo.overlap.0",
+            "demo.sign.0",
+            "demo.wrap.0"
+          ]
+        },
+        "records_digest": "ee84185ea9bb1a5699d216055b20d2dd5a96fdd08e718d35886aaee52fa1d5e4",
+        "certified": false,
+        "warning": "Development records only; provider identity and evidence authenticity unverified. Repeated tasks are not independent."
+      },
+      {
+        "model_revision": "scripted-fixture",
+        "policy_digest": "a27b4f87e95fb61da8422622bfb67c9ffed1f16d95e9825f784630aa25a51be6",
+        "attempts": 6,
+        "distinct_tasks": 6,
+        "passes": 6,
+        "failure_counts": {},
+        "distinct_task_support": {},
+        "evidence": {},
+        "records_digest": "b5105ecb4cd48f164b8ab31c99f1d67ae9909b4e0bd68bc0dbd0c93ab903cbec",
+        "certified": false,
+        "warning": "Development records only; provider identity and evidence authenticity unverified. Repeated tasks are not independent."
+      }
+    ],
+    "certified": false,
+    "warning": "Public development probes only; no model performance or promotion claim. Local cost estimate, provider may be a fixture."
+  },
+  "candidate_hypotheses": {
+    "profile": {
+      "model_revision": "scripted-fixture",
+      "policy_digest": "0028fd0918defb13ec64746f33c2f56dbdfce05bbfd073bffa7f98a7975e14a5",
+      "attempts": 6,
+      "distinct_tasks": 6,
+      "passes": 0,
+      "failure_counts": {
+        "behavior_mismatch": 6,
+        "edge_case_failure": 5
+      },
+      "distinct_task_support": {
+        "behavior_mismatch": 6,
+        "edge_case_failure": 5
+      },
+      "evidence": {
+        "behavior_mismatch": [
+          "demo.ceil-div.0",
+          "demo.clamp.0",
+          "demo.discount.0",
+          "demo.overlap.0",
+          "demo.sign.0",
+          "demo.wrap.0"
+        ],
+        "edge_case_failure": [
+          "demo.ceil-div.0",
+          "demo.discount.0",
+          "demo.overlap.0",
+          "demo.sign.0",
+          "demo.wrap.0"
+        ]
+      },
+      "records_digest": "ee84185ea9bb1a5699d216055b20d2dd5a96fdd08e718d35886aaee52fa1d5e4",
+      "certified": false,
+      "warning": "Development records only; provider identity and evidence authenticity unverified. Repeated tasks are not independent."
+    },
+    "candidates": [
+      {
+        "policy": {
+          "policy_id": "hyp-26e6d2285c08704d",
+          "interventions": [
+            "acceptance_criteria"
+          ]
+        },
+        "support_score": 11,
+        "supporting_run_ids": [
+          "demo.ceil-div.0",
+          "demo.clamp.0",
+          "demo.discount.0",
+          "demo.overlap.0",
+          "demo.sign.0",
+          "demo.wrap.0"
+        ],
+        "status": "untested_hypothesis"
+      },
+      {
+        "policy": {
+          "policy_id": "hyp-f3fc1812441ef2d9",
+          "interventions": [
+            "reproduce_first"
+          ]
+        },
+        "support_score": 6,
+        "supporting_run_ids": [
+          "demo.ceil-div.0",
+          "demo.clamp.0",
+          "demo.discount.0",
+          "demo.overlap.0",
+          "demo.sign.0",
+          "demo.wrap.0"
+        ],
+        "status": "untested_hypothesis"
+      },
+      {
+        "policy": {
+          "policy_id": "hyp-3f407b15dfce272d",
+          "interventions": [
+            "regression_checks"
+          ]
+        },
+        "support_score": 5,
+        "supporting_run_ids": [
+          "demo.ceil-div.0",
+          "demo.discount.0",
+          "demo.overlap.0",
+          "demo.sign.0",
+          "demo.wrap.0"
+        ],
+        "status": "untested_hypothesis"
+      }
+    ],
+    "certified": false,
+    "warning": "Rule-based candidate generation; scores are heuristic, not expected uplift. No automatic promotion."
+  },
+  "ledger": {
+    "cap": 10000,
+    "spent": 360,
+    "pending": 0,
+    "unsettled": 0,
+    "halted": false
+  }
+}

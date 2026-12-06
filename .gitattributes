@@ -1,0 +1,7 @@
+# The repository regression checks the exact bytes of its reviewed inputs.
+/examples/repository_fixture/** -text
+/examples/practice_booking/issue.md text eol=lf
+/examples/practice_booking/source/** text eol=lf
+/requirements-phase-a-*.lock text eol=lf
+/requirements-*.lock text eol=lf
+/scripts/*.sh text eol=lf

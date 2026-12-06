@@ -1,0 +1,7 @@
+{
+  "policy_id": "candidate",
+  "interventions": [
+    "reproduce_first",
+    "regression_checks"
+  ]
+}

@@ -1,0 +1,12 @@
+diff --git a/frontierbridge/ledger.py b/frontierbridge/ledger.py
+--- a/frontierbridge/ledger.py
++++ b/frontierbridge/ledger.py
+@@ -40,7 +40,7 @@
+                 raise ValueError('duplicate call ID') from e
+     def settle(self, key, actual):
+         if type(actual) is not int or actual < 0:
+-            raise ValueError('invalid actual charge')
++            raise ValueError('invalid charge')
+         with self._transaction() as db:
+             row = db.execute('SELECT reserved,actual FROM calls WHERE id=?',(key,)).fetchone()
+             if row is None or row[1] is not None:

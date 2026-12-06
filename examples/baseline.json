@@ -1,0 +1,7 @@
+{
+  "arm_id": "baseline",
+  "model_revision": "synthetic",
+  "scaffold_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "policy_digest": "0028fd0918defb13ec64746f33c2f56dbdfce05bbfd073bffa7f98a7975e14a5",
+  "budget_usd": 1
+}

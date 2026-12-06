@@ -1,0 +1,48 @@
+name: Repository worker smoke (trusted fixture)
+on:
+  workflow_dispatch:
+    inputs:
+      python_image:
+        description: Reviewed Docker Hub Python image by digest (python@sha256:...)
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  worker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.11'
+      - name: Capture host resources and build the authored fixture
+        env:
+          PYTHON_IMAGE: ${{ inputs.python_image }}
+        run: |
+          [[ "$PYTHON_IMAGE" =~ ^python@sha256:[0-9a-f]{64}$ ]]
+          uname -m
+          free -m
+          df -h /
+          docker version
+          docker build --pull --build-arg "PYTHON_IMAGE=$PYTHON_IMAGE" -t frontierbridge-fixture:dev examples/repository_fixture
+      - name: Check the local container boundary
+        run: |
+          image="$(docker image inspect --format '{{.Id}}' frontierbridge-fixture:dev)"
+          bash scripts/container-preflight.sh "$image"
+      - name: Evaluate authored patches in containers
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from frontierbridge.worker import evaluate_patch
+          image = subprocess.check_output(['docker','image','inspect','--format','{{.Id}}','frontierbridge-fixture:dev'],text=True).strip()
+          root = Path('examples/repository_fixture')
+          for patch, expected in [('incomplete_fix.diff','test_failure'),('known_fix.diff','pass')]:
+              result=evaluate_patch(image_id=image,patch=(root/patch).read_text(),allowed=['frontierbridge/ledger.py'])
+              print(json.dumps(result,indent=2))
+              assert result['status']==expected and result['cleanup_confirmed'], result
+          PY

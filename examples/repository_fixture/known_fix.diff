@@ -1,0 +1,12 @@
+diff --git a/frontierbridge/ledger.py b/frontierbridge/ledger.py
+--- a/frontierbridge/ledger.py
++++ b/frontierbridge/ledger.py
+@@ -39,6 +39,8 @@
+             except sqlite3.IntegrityError as e:
+                 raise ValueError('duplicate call ID') from e
+     def settle(self, key, actual):
++        if not isinstance(key, str) or not key:
++            raise ValueError('invalid call ID')
+         if type(actual) is not int or actual < 0:
+             raise ValueError('invalid actual charge')
+         with self._transaction() as db:

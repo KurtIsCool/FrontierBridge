@@ -1,0 +1,10 @@
+{
+  "docker": false,
+  "docker_socket": false,
+  "swebench": false,
+  "mini_swe_agent": false,
+  "pyarrow": false,
+  "cryptography": true,
+  "provider_credentials_present": false,
+  "certified": false
+}

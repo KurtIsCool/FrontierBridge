@@ -1,0 +1,17 @@
+#!/bin/sh
+# Trusted image entrypoint. Input is a candidate Git diff; no host mounts.
+set -eu
+umask 077
+export PATH=/usr/local/bin:/usr/bin:/bin
+export GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null
+export PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/work/repo
+mkdir /work/repo
+cp -R /opt/frontierbridge/target/. /work/repo/
+chmod -R u+rwX /work/repo
+cd /work/repo
+cat > /work/candidate.diff
+if ! git apply --check -- /work/candidate.diff; then exit 11; fi
+if ! git apply -- /work/candidate.diff; then exit 11; fi
+# No external tests or writable oracle files are mounted into the container.
+# A process exit alone is not a security-grade verifier against malicious candidates.
+exec python -P /opt/frontierbridge/verifier/test_ledger.py

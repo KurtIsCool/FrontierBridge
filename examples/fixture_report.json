@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "manifest_digest": "aecc34f019118a805a3a8cd4215d54946f73d05fc91cacde07c72a907b900882",
+  "evidence_kind": "synthetic_fixture",
+  "split": "validation",
+  "baseline": {
+    "arm_id": "baseline",
+    "model_revision": "synthetic",
+    "scaffold_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "policy_digest": "0028fd0918defb13ec64746f33c2f56dbdfce05bbfd073bffa7f98a7975e14a5",
+    "budget_usd": 1
+  },
+  "candidate": {
+    "arm_id": "candidate",
+    "model_revision": "synthetic",
+    "scaffold_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "policy_digest": "a5723169af8172c9d7e4c46d7bccabcd3bb3f840fccce01fa358d8697fc55447",
+    "budget_usd": 1
+  },
+  "observations_digest": "b1495d887a156fed15762d5f00c1c7715bf3a689ea70bb1ef97af79ce46c594a",
+  "baseline_metrics": {
+    "tasks": 20,
+    "successes": 5,
+    "success_rate": 0.25,
+    "cost_usd": 2.0,
+    "cost_per_success": 0.4,
+    "elapsed_seconds": 20,
+    "infra_errors": 0,
+    "timeouts": 0,
+    "critical_violations": 0
+  },
+  "candidate_metrics": {
+    "tasks": 20,
+    "successes": 20,
+    "success_rate": 1.0,
+    "cost_usd": 2.0,
+    "cost_per_success": 0.1,
+    "elapsed_seconds": 20,
+    "infra_errors": 0,
+    "timeouts": 0,
+    "critical_violations": 0
+  },
+  "repository_families": 4,
+  "cluster_exploratory": {
+    "tasks": 20,
+    "clusters": 4,
+    "informative_clusters": 3,
+    "wins": 15,
+    "losses": 0,
+    "uplift": 0.75,
+    "one_sided_p": 0.125,
+    "cluster_differences": {
+      "r0": 0,
+      "r1": 5,
+      "r2": 5,
+      "r3": 5
+    },
+    "certified": false,
+    "warning": "Exploratory sign-flip test assumes independent exchangeable cluster signs; not a confidence interval or proof of generalization."
+  },
+  "uplift": 0.75,
+  "exploratory_p_value": 3.0517578125e-05,
+  "exploratory_gate_passed": true,
+  "reasons": [],
+  "certified": false,
+  "certification_blockers": [
+    "external evaluator authenticity not verified",
+    "cluster-aware confirmatory evaluation not implemented",
+    "sealed evaluation not implemented"
+  ],
+  "warning": "Exploratory independent-pair test; repository clustering may invalidate inference. No performance claim or deployment authorization.",
+  "report_digest": "03de7e409c033711d7e6a8cdcd2420eef1d85b0f85368cea8fd95c7168960b04"
+}
