@@ -1,67 +1,61 @@
 # FrontierBridge
 
-FrontierBridge is an experimental toolkit for checking code fixes produced by
-AI coding agents. Give an agent a bug report and a copy of the code. Collect the
-agent's patch, which is a list of its edits. FrontierBridge checks the patch
-against the assignment and lets a separate evaluator run the tests.
+**Test AI-generated code fixes with reproducible bug-fix tasks.** FrontierBridge
+takes Git patches from Codex, Claude Code, or another coding agent and checks
+them against the same starting code and tests. Use it to compare prompts or
+agent workflows and see which fixes preserve existing behavior.
 
-The research question is practical: does a change to the instructions help an
-agent fix more bugs? For example, compare a normal prompt with the same prompt
-plus “reproduce the bug before editing.” Give both sessions the same starting
-code and score them against the same tests.
-
-## Choose a starting point
-
-| If you want to… | Start here |
-| --- | --- |
-| See FrontierBridge work in a few minutes | [Run the offline demo](#run-the-offline-demo) |
-| Give Codex or another coding agent a real practice task | [Export and check a practice patch](#export-and-check-a-practice-patch) |
-| Verify the source on your machine | [Install the test environment](#install-the-test-environment) |
-| Run a scored experiment | [Set up an independent evaluator](#set-up-an-independent-evaluator) |
-
-## Prepare your terminal
-
-Clone this repository or download and extract its source. Open a terminal in
-the folder that contains `pyproject.toml`. You need Python 3.11 or later for the
-basic CLI. The pinned development and evaluation environment uses **CPython
-3.12.13 on x86-64**. Install Git for the repository examples and patch workflow.
-
-The examples below use `python`. If your terminal uses `python3`, substitute
-that command. If you created the verified virtual environment below, use its
-Python executable. From PowerShell that is `./.venv/Scripts/python.exe`, and from
-a Linux shell it is `./.venv/bin/python`.
-
-```text
-python --version
-git --version
-python -m frontierbridge --help
-```
+[![Windows and Linux checks](https://github.com/Legit1105/FrontierBridge/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/Legit1105/FrontierBridge/actions/workflows/test.yml)
+[Apache 2.0 license](LICENSE)
 
 ## Run the offline demo
 
-From the source folder, run:
+With Python 3.11+ and Git installed, you can run the bundled demo without
+Docker, a model account, or an API key.
 
 ```text
+git clone https://github.com/Legit1105/FrontierBridge.git
+cd FrontierBridge
 python -m frontierbridge smoke-probes --journal frontierbridge-demo.sqlite --run-id quickstart-1
-python -m frontierbridge inspect-journal frontierbridge-demo.sqlite
 ```
 
-Look for `pass_counts`. The six authored bugs should yield zero passes and the
-six known fixes should all pass. The second command reads the record saved in
-the SQLite journal. Use a new run ID if you repeat the run in the same journal.
+Look for `"known_bug": 0` and `"known_fix": 6` under `pass_counts`. The six
+authored bugs fail and their six known repairs pass. See the saved result with
+`python -m frontierbridge inspect-journal frontierbridge-demo.sqlite`. Use a
+new run ID if you repeat the demo in the same journal.
 
-This demo uses bundled examples and runs without Docker, a model account, or
-an API key. To see Git patches instead of expressions, run the bundled ledger
-fixture in a new directory:
+To see a Git patch go through three tests, run the bundled ledger fixture:
 
 ```text
 python -m examples.trusted_repository_smoke --workdir ledger-demo-01
 ```
 
-In its JSON output, the original and incomplete repair should each have
-`passed: false`. The corrected version should have `passed: true`. Each arm has
-three tests. Use a different directory name for each run. This fixture runs
-the bundled source and authored patches on the host.
+The original and incomplete repairs should show `passed: false`. The known
+repair should show `passed: true`. Run it in a new work directory each time.
+This fixture runs the bundled source and authored patches on the host.
+
+## Choose a starting point
+
+| If you want to? | Start here |
+| --- | --- |
+| Test a patch from your own coding-agent session | [Export and check a practice patch](#export-and-check-a-practice-patch) |
+| Verify the source on your machine | [Install the test environment](#install-the-test-environment) |
+| Compare prompts or agent workflows under the same conditions | [Set up an independent evaluator](#set-up-an-independent-evaluator) |
+
+Try the same task twice. One session uses the standard prompt. The other
+adds ?reproduce the bug before editing.?
+FrontierBridge preserves each assignment and patch so both attempts can be
+checked against the same tests.
+
+## Prepare your terminal
+
+Run these examples from the source folder that contains `pyproject.toml`. Use
+`python3` if that is what your system calls Python. Use Git for the repository
+examples and patch workflow. The pinned evaluation environment is **CPython
+3.12.13 on x86-64**. If you created the virtual environment below, use
+`./.venv/Scripts/python.exe` in PowerShell or `./.venv/bin/python` in Linux.
+
+List available commands with `python -m frontierbridge --help`.
 
 ## Export and check a practice patch
 
@@ -210,7 +204,7 @@ also covers the separate-account storage probe and Docker preflight.
 | Ubuntu 26.04 on WSL 2 | All 148 tests passed and all 12 locked dependencies passed their consistency check. |
 | Trusted Docker fixture | The incomplete repair failed and the known repair passed. Cleanup was confirmed for both runs. |
 | Model benchmarking | The independent scored pilot, external benchmark evaluation, and model comparisons remain pending. |
-| Release checks | GitHub-hosted workflows and the online dependency advisory screen remain to be verified. |
+| Hosted checks | See the Windows and Linux workflow badge for current test and dependency advisory results. |
 
 See the [experimental recovery report](EXPERIMENTAL_RECOVERY_REPORT.md) for
 the commands, evidence, and remaining milestones. The
@@ -226,6 +220,14 @@ advisory screening. The [changelog](CHANGELOG.md) has version history.
 | The patch is empty | Confirm the agent edited the right extracted copy and left the edits uncommitted. Check `git -C repo status --short`. |
 | The patch fails intake | Check the original assignment ZIP, the checksum, and the allowed paths. Re-export from Git so the patch keeps its original LF line endings. |
 | Docker worker unavailable | Use the disposable Linux evaluator described in the manual guide. The offline demos run separately without it. |
+
+## Contribute a reproducible example
+
+[Open an issue](https://github.com/Legit1105/FrontierBridge/issues) if a
+quickstart command fails or a step is unclear. Include your operating system,
+Python version, the exact command, and the short error. To propose a public
+practice task, describe one small bug, the expected behavior, and a regression
+case that should still pass. Share source you can redistribute.
 
 ## License and repository contents
 
