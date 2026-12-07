@@ -5,7 +5,7 @@ takes Git patches from Codex, Claude Code, or another coding agent and checks
 them against the same starting code and tests. Use it to compare prompts or
 agent workflows and see which fixes preserve existing behavior.
 
-[![Windows and Linux checks](https://github.com/Legit1105/FrontierBridge/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/Legit1105/FrontierBridge/actions/workflows/test.yml)
+[![Windows and Linux checks](https://github.com/KurtIsCool/FrontierBridge/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/KurtIsCool/FrontierBridge/actions/workflows/test.yml)
 [Apache 2.0 license](LICENSE)
 
 ## Run the offline demo
@@ -14,7 +14,7 @@ With Python 3.11+ and Git installed, you can run the bundled demo without
 Docker, a model account, or an API key.
 
 ```text
-git clone https://github.com/Legit1105/FrontierBridge.git
+git clone https://github.com/KurtIsCool/FrontierBridge.git
 cd FrontierBridge
 python -m frontierbridge smoke-probes --journal frontierbridge-demo.sqlite --run-id quickstart-1
 ```
@@ -223,7 +223,7 @@ advisory screening. The [changelog](CHANGELOG.md) has version history.
 
 ## Contribute a reproducible example
 
-[Open an issue](https://github.com/Legit1105/FrontierBridge/issues) if a
+[Open an issue](https://github.com/KurtIsCool/FrontierBridge/issues) if a
 quickstart command fails or a step is unclear. Include your operating system,
 Python version, the exact command, and the short error. To propose a public
 practice task, describe one small bug, the expected behavior, and a regression
